@@ -70,7 +70,7 @@ Each bank account starts with a default role that all members will join when the
 
 ### How to create roles?:
 <details>
-  <summary>GUI Approach</summary>
+  <summary><b>GUI Approach</b></summary>
 1. Use the /banks command, click the account you want to create a role for, and click on the Roles button.<br>
 2. Click on the new role button.<br>
 3. Follow the prompt as instructed.<br>
