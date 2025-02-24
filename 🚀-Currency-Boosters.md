@@ -7,7 +7,7 @@ Use the **/ueconomy boosters toggle** command and supply it with the name of the
 All created boosters are located inside the boosters folder in its own .yml file. From there, you can configure the booster's display name, what currencies it applies to, the default display, etc. You can learn more about these settings below.
 
 <details>
-  <summary>Settings</summary>
+  <summary><b>Settings</b></summary>
   - <b>Display Name</b>: Self-explanatory.<br>
 - <b>Currency IDs</b>: The IDs of the currencies to allow this booster for.<br>
 - <b>Type</b>: The type of booster (either adder or multiplier).<br>
