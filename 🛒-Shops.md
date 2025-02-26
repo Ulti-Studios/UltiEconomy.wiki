@@ -7,8 +7,8 @@ UltiEconomy also features a GUI shop system that allows users to spend their cur
 >[!NOTE]
 > When the shop is created, it's automatically private from the public. You can toggle this status __at any time__ via the edit GUI for the shop via the /shop edit {name} command.
 
-**How to delete a shop?:**
-Use the /shop delete {name} command.
+**How to delete a shop?:**  
+Use the **/shop delete {name}** command.
 
 ## Other Features
 ### Happy Hour:
